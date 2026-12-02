@@ -2,6 +2,16 @@
 
 Прототип воксельной песочницы в стиле Minecraft на Python + Ursina Engine.
 
+## Скриншоты
+
+### Плоский мир (старт)
+
+![Плоский мир из травы](screenshots/01_flat_world.jpg)
+
+### Строим из разных блоков
+
+![Постройка из земли, камня и кирпича](screenshots/02_building.jpg)
+
 ## Возможности MVP
 
 - Плоский мир 20×20
@@ -35,6 +45,7 @@ python main.py
 
 ```
 ├── .github/workflows/ci.yml   # CI: flake8 + pytest
+├── screenshots/               # Скриншоты игры
 ├── main.py                    # Графический слой (Ursina)
 ├── world.py                   # Чистая логика мира (тестируемая)
 ├── test_world.py              # Unit-тесты
